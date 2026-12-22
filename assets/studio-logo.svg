@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-label="Illustration Studio open book and drawing pen">
+ <rect x="4" y="4" width="248" height="248" rx="50" fill="#172B3B"/>
+ <path d="M45 81c27-9 55-5 83 13 28-18 56-22 83-13v103c-27-7-55-4-83 14-28-18-56-21-83-14z" fill="#F7F3E8"/>
+ <path d="M128 96v101M60 106c22-4 40 0 54 10m-54 10c20-4 39 0 54 10m-54 10c20-4 39 0 54 10m28-28c14-10 33-14 54-10m-54 20c14-10 33-14 54-10" fill="none" stroke="#172B3B" stroke-width="6" stroke-linecap="round"/>
+ <path d="M126 116l58-58c5-5 13-5 18 0l6 6c5 5 5 13 0 18l-58 58-32 8z" fill="#E3B75C" stroke="#172B3B" stroke-width="7" stroke-linejoin="round"/>
+ <path d="M181 63l22 22m-67 26 20 20" fill="none" stroke="#172B3B" stroke-width="6"/>
+ <path d="M118 148l8-32 25 25z" fill="#F7F3E8" stroke="#172B3B" stroke-width="5" stroke-linejoin="round"/>
+</svg>
